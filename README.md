@@ -9,7 +9,7 @@
   
   Hopefully my code can be read by others easily. For me coding is how to work everything with fully autonomous. **Manualization is a form of laziness to make it automatic** 🔥
   <h5>
-    <i>"A good character is the best tombstone. Carve your name on hearts, not on marble."</i>
+    <i>"The ego wants comfort and certainty. The soul wants to live fully."</i>
   </h5>
 </div>
 
