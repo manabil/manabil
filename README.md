@@ -9,7 +9,7 @@
   
   Hopefully my code can be read by others easily. For me coding is how to work everything with fully autonomous. **Manualization is a form of laziness to make it automatic** 🔥
   <h5>
-    <i>"The ego wants comfort and certainty. The soul wants to live fully."</i>
+    <i>"Every traveler has a home of his own, and he learns to appreciate it the more from his wandering."</i>
   </h5>
 </div>
 
@@ -17,7 +17,7 @@
 - 🎵 Love playing lofi music and coding
 - 🧿 Start to learn Machine Learning journey
 - 💬 Ask me about anything via linkedin
-- 🛌 I've spent 102 months of my life asleep
+- 🛌 I've spent 51 months of my life asleep
   
 <div align="center">
   
